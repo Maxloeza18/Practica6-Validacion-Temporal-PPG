@@ -1,0 +1,6 @@
+# Archivos temporales de MATLAB y editores
+*.asv
+*.m~
+*~
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3 @@
+Registro	SNR_ECG_dB	SNR_PPG_Bio_dB	SNR_PPG_MAX_dB	Corr_Cruzada	Tau_Latencia_ms	Jitter_Sigma_ms	PAT_Bio_Media_ms	PAT_Bio_DE_ms	PAT_MAX_Crudo_ms	PAT_MAX_Comp_ms	Error_Crudo_ms	Error_Comp_ms	Error_Comp_DE_ms
+REG1	31.19	47.52	46.43	0.603	1	0	248.03	36.92	207.72	206.72	-40.31	-41.31	7.03
+REG2	25.29	32.66	33.12	0.252	7.92	13.67	276.2	8.27	236.31	228.39	-39.89	-47.81	74.7
